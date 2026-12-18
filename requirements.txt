@@ -1,0 +1,2 @@
+# This project uses only Python's built-in standard library (pathlib, os).
+# No external third-party packages are required.
